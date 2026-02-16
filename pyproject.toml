@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todolist"
+version = "1.0.0"
+description = "A feature-rich to-do list application with authentication, security, and rate limiting"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Elsy Ntinyari"}
+]
+keywords = ["todo", "fastapi", "rest-api", "task-management", "sqlmodel"]
+
+dependencies = [
+    "fastapi>=0.104.0",
+    "sqlmodel>=0.0.14",
+    "uvicorn[standard]>=0.24.0",
+    "python-jose[cryptography]>=3.3.0",  # JWT support
+    "passlib[bcrypt]>=1.8.0",            # password hashing
+    "slowapi>=0.1.6",                    # rate limiting
+    "python-dotenv>=1.0.0",              # .env support
+    "pydantic-settings>=2.12.2",         # config with BaseSettings (Pydantic v2)
+    "python-multipart>=0.0.6",           # form data support (login)
+]
+
+[project.urls]
+Repository = "https://github.com/yourusername/todo_list"
+Documentation = "https://github.com/yourusername/todo_list#readme"
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "httpx>=0.25.0",
+    "black>=24.3.0",
+    "isort>=6.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-v"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["*/tests/*", "*/__pycache__/*"]
