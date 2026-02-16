@@ -27,8 +27,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/yourusername/todo_list"
-Documentation = "https://github.com/yourusername/todo_list#readme"
+Repository = "https://github.com/Ntinyarielsy/fastapi-todo-list"
+Documentation = "https://github.com/Ntinyarielsy/fastapi-todo-list#readme"
 [project.optional-dependencies]
 dev = [
     "pytest>=7.4.0",

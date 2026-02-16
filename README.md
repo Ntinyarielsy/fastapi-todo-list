@@ -224,7 +224,3 @@ def test_create_task_unauthorized(client):
 - **Pytest** - Testing framework with fixtures support
 - **httpx** - Async HTTP client for testing
 - **Python** - Language (version >=3.9)
-
-## License
-
-MIT
